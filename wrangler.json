@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "ocass-prod",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "bd97d4df-0d4e-405b-b66e-9474dd4ed932",
+			"database_name": "ocass_prod_dev"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
